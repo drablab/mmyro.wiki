@@ -21,4 +21,8 @@
 * arcby_callback( path=_"/motors/arcby",_ args=_(int degrees, int radius)_ )
 * stop_callback( path=_"motors/stop",_ args=_None_ )
 
+**Sensor Methods**
+
+* ff
+
 
