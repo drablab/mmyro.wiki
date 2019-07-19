@@ -31,10 +31,6 @@ getMicrophone()
 
 arc()
 
-setPosition()
-
-setAngle()
-
 pickAFolder()
 
 pickAFile()
