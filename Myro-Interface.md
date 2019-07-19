@@ -23,6 +23,21 @@
 
 **Sensor Methods**
 
-* ff
+* light_callback( path=_"sensors/light",_ args=_None_ )
+* ir_callback( path=_"sensors/ir",_ args=_None_ )
+* line_callback( path=_"sensors/line",_ args=_None_ )
+* stall_callback( path=_"sensors/stall",_ args=_None_ )
+* allsensor_callback( path=_"sensors/all",_ args=_None_ )
+* encoder_callback( path=_"sensors/encoders",_ args=_None_ )
+* resetencoder_callback( path=_"sensors/resetencoders",_ args=_None_ )
+* setposition_callback( path=_"sensors/setposition",_ args=_(int x position in mm, int y position in mm)_ )
+* getposition_callback( path=_"sensors/getposition",_ args=_None_ )
+* setangle_callback( path=_"sensors/setangle",_ args=_(int angle in degrees)_ )
+* getangle_callback( path=_"sensors/getangle",_ args=_None_ )
+
+**Miscellaneous Methods**
+
+
+
 
 
