@@ -9,6 +9,10 @@
 * backward_callback( path=_"/motors/backward",_ args=_(float motors, float duration)_ )
 * turnleft_callback( path=_"/motors/turnleft",_ args=_(float motors, float duration)_ )
 * turnright_callback( path=_"/motors/turnright",_ args=_(float motors, float duration)_ )
-* translate_callback( )
+* translate_callback( path=_"/motors/translate",_ args=_(float motors)_ )
+* rotate_callback( path=_"/motors/rotate",_ args=_(float motors)_ )
+* move_callback( path=_"/motors/move",_ args=_(float translate, float rotate)_ )
+* moveto_callback( path=_"/motors/moveto",_ args=_(int x position in mm, int y position in mm)_ )
+* moveby_callback( path=_"/motors/moveto",_ args=_(int x mm, int y mm)_ )
 
 
