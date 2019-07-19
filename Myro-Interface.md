@@ -1,6 +1,8 @@
 
 **Myro Interface**
 
+
+
 **Motor methods**
 
 * joystick_callback( path=_"/motors/joystick",_ args=_(float left motor, float right motor)_ )
@@ -21,6 +23,7 @@
 * arcby_callback( path=_"/motors/arcby",_ args=_(int degrees, int radius)_ )
 * stop_callback( path=_"motors/stop",_ args=_None_ )
 
+
 **Sensor Methods**
 
 * light_callback( path=_"sensors/light",_ args=_None_ )
@@ -36,6 +39,23 @@
 * getangle_callback( path=_"sensors/getangle",_ args=_None_ )
 
 **Miscellaneous Methods**
+
+* battery_callback( path=_"/battery",_ args=_None_ )
+* setname_callback( path=_"/setname",_ args=_string name_ )
+* getname_callback( path=_"/getname",_ args=_None_ )
+* picture_callback( path=_"/picture",_ args=_None_ )
+* darkencamera_callback( path=_"/darkencamera",_ args=_int gain level_ )
+* manualcamera_callback( path=_"/manualcamera",_ args=_int gain, int brightness, int exposure_ )
+* autocamera_callback( path=_"/autocamera",_ args=_None_ )
+* getvolume_callback( path=_"/getvolume",_ args=_None_ )
+* setvolume_callback( path=_"/setvolume",_ args=_int volume_ )
+* getinfo_callback( path=_"/info",_ args=_None_ )
+* led_callback( path=_"/LED",_ args=_(string position, string "on/off"_ )
+* beep2_callback( path=_"/beep2",_ args=_(int duration, int frequency 1, int frequency 2)_ )
+* beep1_callback( path=_"/beep1",_ args=_(int duration, int frequency )_ )
+* beep_callback( path=_"/beep",_ args=_None_ )
+
+
 
 
 
