@@ -56,6 +56,12 @@
 * beep_callback( path=_"/beep",_ args=_None_ )
 
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 
 
 
