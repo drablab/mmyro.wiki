@@ -17,7 +17,7 @@
 | turnby_callback( path=_"/motors/turnby",_ args=_(int angle, string "deg" or "rad")_ ) | Turns the robot by the specified degree or radian amount |
 | arc_callback( path=_"/motors/arc",_ args=_(int degrees, int radius)_ ) | Moves the robot the specified degree amount along an arc with a radius given in the second argument **Currently inactive** |
 | arcto_callback( path=_"/motors/arcto",_ args=_(int degrees, int radius)_ ) | Moves the robot to the specified angle along an arc with a radius given in the second argument |
-* arcby_callback( path=_"/motors/arcby",_ args=_(int degrees, int radius)_ ) | Moves the robot the specified degree amount along an arc with a radius specified in the second argument |
+| arcby_callback( path=_"/motors/arcby",_ args=_(int degrees, int radius)_ ) | Moves the robot the specified degree amount along an arc with a radius specified in the second argument |
 | stop_callback( path=_"motors/stop",_ args=_None_ ) | Stop motors | 
 
 
