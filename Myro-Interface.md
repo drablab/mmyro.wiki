@@ -1,27 +1,24 @@
-
-**Myro Interface**
-
-
-
 **Motor methods**
 
-* joystick_callback( path=_"/motors/joystick",_ args=_(float left motor, float right motor)_ )
-* motor_callback( path=_"/motors/motors",_ args=_(float left motor, float right motor, float duration)_ )
-* forward_callback( path=_"/motors/forward",_ args=_(float motors, float duration)_ )
-* backward_callback( path=_"/motors/backward",_ args=_(float motors, float duration)_ )
-* turnleft_callback( path=_"/motors/turnleft",_ args=_(float motors, float duration)_ )
-* turnright_callback( path=_"/motors/turnright",_ args=_(float motors, float duration)_ )
-* translate_callback( path=_"/motors/translate",_ args=_(float motors)_ )
-* rotate_callback( path=_"/motors/rotate",_ args=_(float motors)_ )
-* move_callback( path=_"/motors/move",_ args=_(float translate, float rotate)_ )
-* moveto_callback( path=_"/motors/moveto",_ args=_(int x position in mm, int y position in mm)_ )
-* moveby_callback( path=_"/motors/moveby",_ args=_(int x mm, int y mm)_ )
-* turnto_callback( path=_"/motors/turnto",_ args=_(int angle, string "deg" or "rad")_ )
-* turnby_callback( path=_"/motors/turnby",_ args=_(int angle, string "deg" or "rad")_ )
-* arc_callback( path=_"/motors/arc",_ args=_(int degrees, int radius)_ ) **Currently not working**
-* arcto_callback( path=_"/motors/arcto",_ args=_(int degrees, int radius)_ )
-* arcby_callback( path=_"/motors/arcby",_ args=_(int degrees, int radius)_ )
-* stop_callback( path=_"motors/stop",_ args=_None_ )
+| Usage | Description |
+| - | - |
+| joystick_callback( path=_"/motors/joystick",_ args=_(float left motor, float right motor)_ ) | Takes two floats between -1 and 1 for left and right motor power, where negative values power the motors in reverse |
+| motor_callback( path=_"/motors/motors",_ args=_(float left motor, float right motor, float duration)_ ) | Takes the same input as joystick_callback, but with an added float for duration **Currently inactive **|
+| forward_callback( path=_"/motors/forward",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where negative values power the motors in reverse, and one float for duration |
+| backward_callback( path=_"/motors/backward",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where positive values power the motors in reverse, and one for duration |
+| turnleft_callback( path=_"/motors/turnleft",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where positive values turn the robot to the left |
+| turnright_callback( path=_"/motors/turnright",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where positive values turn the robot to the right |
+| translate_callback( path=_"/motors/translate",_ args=_(float motors)_ ) | Takes one float between -1 and 1 for motor power, where negative values power the motors in reverse |
+| rotate_callback( path=_"/motors/rotate",_ args=_(float motors)_ ) | Takes one float between -1 and 1 for motor power, where positive values rotate the robot to the left |
+| move_callback( path=_"/motors/move",_ args=_(float translate, float rotate)_ ) | Takes one float between -1 and 1 for translational motor power, where negative values power the motors in reverse, and one float between -1 and 1 for rotational motor power, where positive values rotate the robot to the left |
+| moveto_callback( path=_"/motors/moveto",_ args=_(int x position in mm, int y position in mm)_ ) | Moves the robot to the specified x,y global coordinates |
+| moveby_callback( path=_"/motors/moveby",_ args=_(int x mm, int y mm)_ ) | Moves the robot by the specified x,y amount in the global coordinate system |
+| turnto_callback( path=_"/motors/turnto",_ args=_(int angle, string "deg" or "rad")_ ) | Turns the robot to the specified angle, in degrees or radians |
+| turnby_callback( path=_"/motors/turnby",_ args=_(int angle, string "deg" or "rad")_ ) | Turns the robot by the specified degree or radian amount |
+| arc_callback( path=_"/motors/arc",_ args=_(int degrees, int radius)_ ) | Moves the robot the specified degree amount along an arc with a radius given in the second argument **Currently inactive** |
+| arcto_callback( path=_"/motors/arcto",_ args=_(int degrees, int radius)_ ) | Moves the robot to the specified angle along an arc with a radius given in the second argument |
+* arcby_callback( path=_"/motors/arcby",_ args=_(int degrees, int radius)_ ) | Moves the robot the specified degree amount along an arc with a radius specified in the second argument |
+| stop_callback( path=_"motors/stop",_ args=_None_ ) | Stop motors | 
 
 
 **Sensor Methods**
@@ -54,13 +51,6 @@
 * beep2_callback( path=_"/beep2",_ args=_(int duration, int frequency 1, int frequency 2)_ )
 * beep1_callback( path=_"/beep1",_ args=_(int duration, int frequency )_ )
 * beep_callback( path=_"/beep",_ args=_None_ )
-
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 
 
 
