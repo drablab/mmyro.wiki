@@ -1,10 +1,10 @@
 **Motor methods**
 
-| Usage | Description |
-| - | - |
-| joystick_callback( path=_"/motors/joystick",_ args=_(float left motor, float right motor)_ ) | Takes two floats between -1 and 1 for left and right motor power, where negative values power the motors in reverse |
-| motor_callback( path=_"/motors/motors",_ args=_(float left motor, float right motor, float duration)_ ) | Takes the same input as joystick_callback, but with an added float for duration **Currently inactive **|
-| forward_callback( path=_"/motors/forward",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where negative values power the motors in reverse, and one float for duration |
+| Path | Args | Description |
+| - | - | - |
+| _/motors/joystick_ | _float left motor, float right motor)_ | Takes two floats between -1 and 1 for left and right motor power, where negative values power the motors in reverse |
+| _/motors/motors_ | float left motor, float right motor, float duration_ | Takes the same input as joystick_callback, but with an added float for duration **Currently inactive **|
+| _/motors/forward_ | _float motors, float duration_ | Takes one float between -1 and 1 for motor power, where negative values power the motors in reverse, and one float for duration |
 | backward_callback( path=_"/motors/backward",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where positive values power the motors in reverse, and one for duration |
 | turnleft_callback( path=_"/motors/turnleft",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where positive values turn the robot to the left |
 | turnright_callback( path=_"/motors/turnright",_ args=_(float motors, float duration)_ ) | Takes one float between -1 and 1 for motor power, where positive values turn the robot to the right |
