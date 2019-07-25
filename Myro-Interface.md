@@ -44,6 +44,7 @@
 
 | Path | Args | Description |
 | - | - | - |
+| _/setIP_ | string local ip, string local port | Sets IP address to which server will send OSC (default is "localhost", "7000") |
 | _/battery_ | _None_ | Returns battery level to “/battery” |
 | _/setname_ | _string name_ | Sets Scribbler name to the given string |
 | _/getname_ | _None_ | Returns current Scribbler name to “/name” |
